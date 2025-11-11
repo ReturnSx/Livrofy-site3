@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LivroFy - Sobre</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+    :root {
+      --rosa-claro: #F9E7EF;
+      --rosa-forte: #E24584;
+      --cinza-escuro: #444;
+      --branco: #ffffff;
+      --card-bg: #fff7fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(180deg, #FCECF3, #F9E7EF);
+      margin: 0;
+      padding: 24px;
+      color: var(--cinza-escuro);
+    }
+    .container {
+      max-width: 900px;
+      margin: 32px auto;
+      background: var(--branco);
+      padding: 48px;
+      border-radius: 26px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.10);
+      border: 1px solid #f7d9e8;
+    }
+    h1, h2 { color: var(--rosa-forte); font-weight: 700; letter-spacing: -0.5px; }
+    h1 { font-size: 34px; }
+    h2 { margin-top: 40px; font-size: 26px; }
+    p { line-height: 1.8; font-size: 18px; }
+    .authors, .benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+      gap: 16px;
+      margin-top: 16px;
+      list-style: none;
+      padding: 0;
+    }
+    .card {
+      background: var(--card-bg);
+      padding: 16px 18px;
+      border-radius: 14px;
+      border: 1px solid #f0cfe2;
+      font-weight: 600;
+      font-size: 17px;
+      transition: 0.25s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.09);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Menu Hambúrguer -->
+  <div style="position:fixed; top:20px; right:20px; z-index:999; cursor:pointer;">
+    <div style="width:32px; height:4px; background:#E24584; border-radius:4px; margin:6px 0;"></div>
+    <div style="width:32px; height:4px; background:#E24584; border-radius:4px; margin:6px 0;"></div>
+    <div style="width:32px; height:4px; background:#E24584; border-radius:4px; margin:6px 0;"></div>
+  </div>
+
+  <!-- Logo da LivroFy -->
+  <div style="text-align:center; margin-bottom:30px;">
+    <img src="logo-livrofy.png" alt="Logo LivroFy" style="width:160px; max-width:80%;">
+    <h2 style="font-size:22px; margin-top:18px; color:#E24584; font-weight:600;">+3000 livros de romance 💕</h2>
+    <p style="font-size:18px; margin-top:-6px; color:#555;">Leia onde e quando quiser — em PDF ou EPUB!</p>
+    <a href="#" style="display:inline-block; margin-top:16px; background:#E24584; color:white; padding:14px 26px; border-radius:14px; font-size:18px; text-decoration:none; font-weight:600; box-shadow:0 6px 16px rgba(226, 69, 132, 0.25);">
+      ✅ Quero acessar agora
+    </a>
+    <div style="display:flex; justify-content:center; gap:14px; margin-top:22px; flex-wrap:wrap;">
+      <div style="background:#fff7fb; padding:14px 22px; border-radius:14px; border:1px solid #f0cfe2; font-size:16px; font-weight:600;">⚡ Acesso imediato</div>
+      <div style="background:#fff7fb; padding:14px 22px; border-radius:14px; border:1px solid #f0cfe2; font-size:16px; font-weight:600;">📚 +3000 títulos</div>
+      <div style="background:#fff7fb; padding:14px 22px; border-radius:14px; border:1px solid #f0cfe2; font-size:16px; font-weight:600;">📄 PDF e EPUB</div>
+    </div>
+  </div>
+
+  
+  </div>
+
+  <div class="container">
+
+    <h1 style="margin-top:10px;">Sobre a LivroFy</h1>
+    <p>A <strong>LivroFy</strong> nasceu do amor pela leitura e do desejo de tornar os melhores romances acessíveis para todas as apaixonadas por histórias que tocam o coração.</p>
+    <p>Com mais de <strong>3000 e‑books</strong> cuidadosamente organizados, oferecemos uma biblioteca completa onde você encontra suas autoras favoritas e descobre novos títulos que vão fazer você se apaixonar ainda mais pela leitura.</p>
+    <p>Nossa missão é simples: proporcionar acesso fácil, rápido e acessível aos melhores romances, para que você possa se perder em histórias incríveis a qualquer hora, em qualquer lugar.</p>
+
+    <h2>Autores que você vai encontrar 💕</h2>
+    <div class="authors-carousel" style="display:flex; overflow-x:auto; gap:20px; padding:10px 0; scroll-snap-type:x mandatory;">
+  <div style="min-width:160px; font-weight:600; font-size:20px; color:#E24584; scroll-snap-align:start; text-align:center;">Colleen Hoover</div>
+  <div style="min-width:160px; font-weight:600; font-size:20px; color:#E24584; scroll-snap-align:start; text-align:center;">Ana Huang</div>
+  <div style="min-width:160px; font-weight:600; font-size:20px; color:#E24584; scroll-snap-align:start; text-align:center;">Ali Hazelwood</div>
+  <div style="min-width:160px; font-weight:600; font-size:20px; color:#E24584; scroll-snap-align:start; text-align:center;">Emily Henry</div>
+  <div style="min-width:160px; font-weight:600; font-size:20px; color:#E24584; scroll-snap-align:start; text-align:center;">Sarah J. Maas</div>
+  <div style="min-width:160px; font-weight:600; font-size:20px; color:#E24584; scroll-snap-align:start; text-align:center;">Taylor Jenkins Reid</div>
+  <div style="min-width:160px; font-weight:600; font-size:20px; color:#E24584; scroll-snap-align:start; text-align:center;">Tessa Bailey</div>
+  <div style="min-width:160px; font-weight:600; font-size:20px; color:#E24584; scroll-snap-align:start; text-align:center;">Elle Kennedy</div>
+  <div style="min-width:160px; font-weight:600; font-size:20px; color:#E24584; scroll-snap-align:start; text-align:center;">Vi Keeland</div>
+  <div style="min-width:160px; font-weight:600; font-size:20px; color:#E24584; scroll-snap-align:start; text-align:center;">Brittainy C. Cherry</div>
+</div>
+  <div class="card" style="min-width:180px; text-align:center; scroll-snap-align:start;">Ana Huang</div>
+  <div class="card" style="min-width:180px; text-align:center; scroll-snap-align:start;">Ali Hazelwood</div>
+  <div class="card" style="min-width:180px; text-align:center; scroll-snap-align:start;">Emily Henry</div>
+  <div class="card" style="min-width:180px; text-align:center; scroll-snap-align:start;">Sarah J. Maas</div>
+  <div class="card" style="min-width:180px; text-align:center; scroll-snap-align:start;">Taylor Jenkins Reid</div>
+  <div class="card" style="min-width:180px; text-align:center; scroll-snap-align:start;">Tessa Bailey</div>
+  <div class="card" style="min-width:180px; text-align:center; scroll-snap-align:start;">Elle Kennedy</div>
+  <div class="card" style="min-width:180px; text-align:center; scroll-snap-align:start;">Vi Keeland</div>
+  <div class="card" style="min-width:180px; text-align:center; scroll-snap-align:start;">Brittainy C. Cherry</div>
+</div>
+
+    <h2>Por que vale a pena comprar?</h2>
+    <ul class="benefits">
+      <li class="card">✅ Atualizações diárias</li>
+      <li class="card">✅ Tudo organizado</li>
+      <li class="card">✅ Navegue ou pesquise</li>
+      <li class="card">✅ PDF e EPUB</li>
+      <li class="card">✅ Acesso imediato</li>
+      <li class="card">✅ Suporte via WhatsApp</li>
+      <li class="card">✅ Acesso vitalício</li>
+    </ul>
+
+    <div style="background:#fff7fb; padding:26px 28px; border-radius:18px; border:1px solid #f0cfe2; box-shadow:0 6px 18px rgba(0,0,0,0.05); margin-top:40px; text-align:center;">
+      <div style="font-size:42px; margin-bottom:6px;">🛡️</div>
+      <h2 style="margin-top:0; font-size:28px; color:#E24584;">Garantia de 7 dias</h2>
+      <p style="font-size:18px; color:#555; max-width:620px; margin:0 auto;">
+        💖 <strong>Você está 100% protegida!</strong><br>
+        Se não encontrar o livro desejado, pode solicitar <strong>reembolso total</strong> ou pedir que adicionemos o título na sua biblioteca.
+      </p>
+    </div>
+
+    <div style="text-align:center; margin:32px 0 10px 0;"><a href="#" style="display:inline-block; background:#E24584; color:white; padding:16px 32px; border-radius:16px; font-size:20px; text-decoration:none; font-weight:600; box-shadow:0 6px 18px rgba(226,69,132,0.30);">
+        ✅ Quero acessar agora
+      </a>
+    </div>
+
+      <footer style="margin-top:32px; text-align:center; font-size:16px; line-height:1.6; color:#555; padding-top:20px; border-top:1px solid #f3cfe2;">
+      <strong style="font-size:20px; color:#E24584; display:block;">LivroFy</strong>
+      <span>Sua biblioteca de romances sempre com você 💕</span><br>
+      <div style="margin-top:10px;">
+        📱 (22) 99847-7221<br>
+        📸 @LivroFyy
+      </div>
+      <div style="margin-top:14px; font-size:14px; color:#777;">
+        © 2025 LivroFy. Todos os direitos reservados.
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
